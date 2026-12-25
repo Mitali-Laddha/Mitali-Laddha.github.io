@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mitali Laddha | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Mitali Laddha, an ECE (AI and ML) student in Pune. Shows introduction, grouped skills, internships, projects, certifications and contact links in a clean professional style.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--muted:#566079;--line:#e3e7ee;--soft:#f6f8fb;--accent:#1f4fbf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:#fff;color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif}
+nav{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;padding:14px;font-weight:500;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--accent)}
+section{padding:64px 22px;scroll-margin-top:50px}
+section:nth-of-type(even){background:var(--soft)}
+.wrap{max-width:1000px;margin:auto}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:26px;margin-bottom:28px}h2::after{content:"";display:block;width:44px;height:3px;background:var(--accent);margin-top:8px}
+h3{font-size:17px;line-height:1.4;margin-bottom:4px}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+.role{color:var(--accent);font-weight:600;font-size:18px;margin:12px 0 18px}
+.hero p{max-width:56ch;color:var(--muted)}
+.pic img{display:block;width:100%;max-width:300px;margin:auto;border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 40px #14213d1f}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;font:600 15px Inter,system-ui,sans-serif;padding:10px 20px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--accent);text-decoration:none;cursor:pointer}
+.btn.main,.btn:hover{background:var(--accent);color:#fff}
+.lead{max-width:68ch;color:var(--muted);font-size:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:32px}
+.stat{padding:20px;color:var(--muted);font-size:14px}.stat strong{display:block;font-size:30px;color:var(--ink)}
+.box{background:#fff;border:1px solid var(--line);border-radius:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:20px}
+.card{padding:24px;transition:box-shadow .2s}.card:hover{box-shadow:0 12px 30px #14213d17}
+.card ul{padding-left:18px;margin-top:10px;color:var(--muted);font-size:15px}
+.card p{color:var(--muted);font-size:15px;margin-top:6px}
+.tag{display:block;color:var(--accent);font-size:13px;font-weight:600;margin-bottom:8px}
+.proj small{display:block;margin-top:14px;color:var(--accent);font-weight:500}
+.skill{padding:22px}.skill div{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.skill span{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:14px}
+.certs{list-style:none;display:grid;gap:12px}.certs li{padding:14px 20px}
+#contact{text-align:center;background:var(--ink);color:#fff}#contact h2::after{margin-inline:auto}#contact .lead{color:#cdd5e6;margin:auto}
+#contact .row{justify-content:center}
+@media(min-width:721px){#projects .cards{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.pic{order:-1}.pic img{max-width:220px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<section class="hero">
+<div class="wrap">
+<div>
+<h1>Mitali Laddha</h1>
+<div class="role">SAP Application Development · Data Analytics · AI &amp; ML</div>
+<p>B.Tech student in Electronics &amp; Communication Engineering (AI &amp; ML) at MIT World Peace University, Pune, with practical experience in SAP application development, operations and data management, and event coordination.</p>
+<div class="row"><a class="btn main" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<div class="pic">
+<img src="mitali.jpg" alt="Portrait of Mitali Laddha, smiling, in a black shirt">
+</div>
+</div>
+</section>
+
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<p class="lead">I like mixing technical and analytical work with people work: coordinating, communicating and solving problems. I want to contribute to data insights, product enablement, partnerships, programme operations and event execution.</p>
+<div class="stats">
+<div class="box stat"><strong>2</strong>internships</div>
+<div class="box stat"><strong>4</strong>featured projects</div>
+<div class="box stat"><strong>88%</strong>test accuracy, custom CNN on thermal images</div>
+<div class="box stat"><strong>2027</strong>B.Tech expected in May</div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="cards">
+<article class="box skill"><h3>Programming &amp; Web</h3><div><span>Python</span><span>SQL</span><span>JavaScript</span><span>React</span><span>HTML</span><span>CSS</span><span>REST APIs</span><span>JSON</span></div></article>
+<article class="box skill"><h3>SAP &amp; Enterprise</h3><div><span>SAPUI5</span><span>SAP CAP</span><span>OData V4</span><span>Fiori Elements</span></div></article>
+<article class="box skill"><h3>AI &amp; Machine Learning</h3><div><span>Machine Learning</span><span>Deep Learning</span><span>CNN</span><span>LSTM</span><span>TensorFlow</span><span>Keras</span><span>OpenCV</span></div></article>
+<article class="box skill"><h3>Generative AI</h3><div><span>RAG</span><span>LangChain</span><span>FAISS</span><span>Sentence Transformers</span><span>Semantic search</span><span>LLM concepts</span><span>Prompt engineering</span></div></article>
+<article class="box skill"><h3>Data &amp; Analytics</h3><div><span>Excel</span><span>Power BI</span><span>Pandas</span><span>NumPy</span><span>Data cleaning</span><span>Reconciliation</span><span>Reporting</span></div></article>
+<article class="box skill"><h3>Databases, Cloud &amp; Tools</h3><div><span>MySQL</span><span>SQLite</span><span>DynamoDB</span><span>AWS Lambda</span><span>API Gateway</span><span>Amazon S3</span><span>Git</span><span>GitHub</span></div></article>
+<article class="box skill"><h3>Core Subjects</h3><div><span>Data Mining</span><span>Image Processing</span><span>Pattern Recognition</span><span>Internet of Things</span></div></article>
+<article class="box skill"><h3>Professional</h3><div><span>Stakeholder communication</span><span>Event coordination</span><span>Research</span><span>Documentation</span><span>Teamwork</span><span>Problem-solving</span><span>Planning &amp; execution</span></div></article>
+<article class="box skill"><h3>Currently Learning</h3><div><span>Hugging Face Transformers</span><span>LLM fine-tuning</span><span>MLOps basics</span><span>SAP BTP</span></div></article>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Experience</h2>
+<div class="cards">
+<article class="box card"><span class="tag">Jul 2026 – Jan 2027</span><h3>SAP Application Development Intern</h3><b>Intellect Bizzware</b>
+<ul><li>Contributed to an AI-enabled product management app using SAPUI5, SAP CAP, OData V4 and Fiori Elements</li><li>Supported workflows, business logic, validations and API integration</li><li>Assisted with testing, debugging and documentation</li></ul></article>
+<article class="box card"><span class="tag">Nov 2025 – May 2026</span><h3>Operations &amp; Data Management Intern</h3><b>Reunionus Private Limited</b>
+<ul><li>Maintained property, pricing and booking data across Beds24, Airbnb and VRBO</li><li>Used Excel, Power BI and Python for reconciliation, markup analysis and reports</li><li>Followed up on data discrepancies with stakeholders</li></ul></article>
+<article class="box card"><span class="tag">Leadership</span><h3>Event Coordinator</h3><b>Rotaract Club of Jalgaon West &amp; MVPM Hostel</b>
+<ul><li>Helped coordinate and run club events</li><li>Supported hostel events, participation and on-ground arrangements</li></ul></article>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="cards">
+<article class="box card proj"><h3>RAG Q&amp;A Search Bot</h3><p>Semantic search that retrieves relevant answers from educational FAQ content.</p><small>Python · Sentence Transformers · FAISS · Pandas · NumPy</small></article>
+<article class="box card proj"><h3>Purchase Order Management</h3><p>CRUD, search and filter, validation and approval workflows.</p><small>SAPUI5 · SAP CAP · OData V4 · Fiori Elements · SQLite</small></article>
+<article class="box card proj"><h3>CrewBridge</h3><p>A contract and gig worker platform concept: onboarding, document processing and job applications.</p><small>Python · AWS Lambda · API Gateway · DynamoDB · S3 · Cognito · Textract</small></article>
+<article class="box card proj"><h3>Thermal Activity Detection</h3><p>Deep learning on thermal images to classify human presence and activity. Custom CNN reached 88% test accuracy.</p><small>Python · CNN · ResNet18 · MobileNetV2</small></article>
+</div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<h2>Certifications &amp; Exposure</h2>
+<ul class="certs">
+<li class="box"><b>AWS Cloud Practitioner Essentials</b> · FutureSkills Prime / NASSCOM, Gold category, 2026 (course certificate)</li>
+<li class="box"><b>Industrial Training, AI &amp; ML</b> · iACE, June 2025</li>
+<li class="box"><b>Power BI Workshop</b> · Be10x, July 2025</li>
+<li class="box"><b>GITEX GLOBAL 2025</b> · Attendee, Dubai, October 2025</li>
+</ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Get in touch</h2>
+<p class="lead" id="mail">laddhamitali@gmail.com</p>
+<div class="row">
+<button class="btn" id="copy">Copy email</button>
+<a class="btn" href="https://linkedin.com/in/mitaliladdha7115" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/Mitali-Laddha" target="_blank" rel="noopener">GitHub</a>
+</div>
+</div></section>
+
+<script>
+const $=id=>document.getElementById(id);
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText('laddhamitali@gmail.com');$('copy').textContent='Copied'}
+  catch(e){getSelection().selectAllChildren($('mail'));$('copy').textContent='Selected, now copy it'}
+};
+</script>
+</body>
+</html>
